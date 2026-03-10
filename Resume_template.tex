@@ -1,0 +1,184 @@
+\documentclass[11pt,a4paper]{article}
+
+% -------------------- Packages --------------------
+\usepackage[left=1.5cm,right=1.5cm,top=1.25cm,bottom=1.25cm]{geometry}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{tabularx}
+\usepackage{ragged2e}
+\usepackage{fontenc}
+\usepackage{lmodern}
+
+% -------------------- Personal Information (Edit Easily) --------------------
+\newcommand{\FullName}{Alex Johnson}
+\newcommand{\Email}{alex.johnson@email.com}
+\newcommand{\Phone}{+91 90000 00000}
+\newcommand{\GitHub}{https://github.com/alexdev}
+\newcommand{\LinkedIn}{https://linkedin.com/in/alexdev}
+
+% -------------------- Colors --------------------
+\definecolor{primaryblue}{RGB}{31,79,216}
+
+% -------------------- Formatting --------------------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\setlist[itemize]{noitemsep, topsep=2pt, leftmargin=1.4em}
+\titlespacing*{\section}{0pt}{6pt}{4pt}
+\renewcommand{\arraystretch}{1.15}
+
+\titleformat{\section}
+  {\color{primaryblue}\large\bfseries}
+  {}
+  {0em}
+  {}[\color{primaryblue}\titlerule]
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=primaryblue,
+    pdfauthor={\FullName},
+    pdftitle={Resume - \FullName}
+}
+
+% -------------------- Document --------------------
+\begin{document}
+\pagestyle{empty}
+
+% -------------------- Header --------------------
+\begin{center}
+{\LARGE \textbf{\color{primaryblue}\FullName}} \\[3pt]
+{\small
+\href{mailto:\Email}{\Email} \;|\;
+\Phone \;|\;
+\href{\GitHub}{GitHub} \;|\;
+\href{\LinkedIn}{LinkedIn}
+}
+\end{center}
+
+% -------------------- Summary --------------------
+\section*{Professional Summary}
+
+Motivated Computer Science student with experience in software development, backend systems, and web technologies. Skilled in building scalable applications, REST APIs, and database-driven solutions. Passionate about learning new technologies and solving real-world problems through efficient and clean code.
+
+% -------------------- Education --------------------
+\section*{Education}
+
+\textbf{Example Institute of Technology} \hfill 2022 -- 2026 \\
+Bachelor of Engineering in Computer Science \hfill CGPA: 8.2 / 10
+
+% -------------------- Technical Skills --------------------
+\section*{Technical Skills}
+
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+
+\textbf{Programming Languages:} &
+Java, Python, JavaScript, C++ \\
+
+\textbf{Backend Development:} &
+Spring Boot, Node.js, Express, REST APIs, JDBC \\
+
+\textbf{Frontend Development:} &
+HTML, CSS, JavaScript, React, Bootstrap \\
+
+\textbf{Databases:} &
+MySQL, PostgreSQL, MongoDB, SQL, CRUD, Joins \\
+
+\textbf{Tools \& Technologies:} &
+Git, GitHub, Docker (basic), Postman, Linux \\
+
+\textbf{Data Science:} &
+NumPy, Pandas, scikit-learn, Data Visualization \\
+
+\textbf{Concepts:} &
+Object-Oriented Programming, Data Structures, DBMS, Operating Systems, Computer Networks
+
+\end{tabularx}
+
+% -------------------- Internship --------------------
+\section*{Internship Experience}
+
+\textbf{TechNova Solutions Pvt Ltd} \hfill Jun 2025 -- Aug 2025 \\
+\textit{Software Development Intern}
+
+\begin{itemize}
+
+\item Developed RESTful APIs using \textbf{Spring Boot} and integrated them with a MySQL database.
+
+\item Built backend modules for user authentication and account management.
+
+\item Tested APIs using \textbf{Postman} and improved response performance through query optimization.
+
+\end{itemize}
+
+% -------------------- Projects --------------------
+\section*{Selected Projects}
+
+\textbf{Task Management System (Full Stack)} \hfill Feb 2026
+
+\begin{itemize}
+
+\item Developed a full-stack task manager using \textbf{React, Node.js, Express, and MongoDB}.
+
+\item Implemented CRUD operations, authentication, and responsive UI.
+
+\item Designed REST APIs and optimized database queries.
+
+\end{itemize}
+
+\textbf{Banking System Application} \hfill Oct 2025
+
+\begin{itemize}
+
+\item Created a console-based banking system using \textbf{Core Java and OOP principles}.
+
+\item Implemented account creation, transaction history, and fund transfer features.
+
+\item Utilized Java Collections and custom exception handling.
+
+\end{itemize}
+
+\textbf{AI Chatbot for Water Conservation} \hfill Jul 2024
+
+\begin{itemize}
+
+\item Built an AI chatbot using \textbf{IBM Watson Assistant}.
+
+\item Designed conversation flows to educate users on water conservation practices.
+
+\item Integrated chatbot with a responsive web interface.
+
+\end{itemize}
+
+% -------------------- Certifications --------------------
+\section*{Certifications}
+
+\begin{itemize}
+
+\item Java Programming Masterclass -- Udemy
+
+\item Web Development Bootcamp -- Udemy
+
+\item Postman API Fundamentals -- Postman
+
+\item Machine Learning Basics -- Coursera
+
+\end{itemize}
+
+% -------------------- Leadership --------------------
+\section*{Leadership \& Activities}
+
+\textbf{Technical Event Coordinator} \hfill 2023 -- 2024 \\
+College Coding Club
+
+\begin{itemize}
+
+\item Organized technical workshops and coding competitions.
+
+
+
+\end{itemize}
+
+
+
+\end{document}
