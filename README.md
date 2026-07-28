@@ -1,3 +1,5 @@
+⭐ If you like this project, please give it a star. Thanks for your support!
+
 # LaTeX Resume Template
 
 A clean and simple **one-page resume template built using LaTeX**.  
@@ -44,6 +46,4 @@ Replace the placeholder values with your own details.
 
 You can edit, remove, or add sections based on your needs.
 
-## License
 
-MIT License
